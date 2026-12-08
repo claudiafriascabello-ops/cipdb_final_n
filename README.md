@@ -1,6 +1,6 @@
 # cipdb_final_n
 
-[Informe](studio_bosque.md)
+[Informe](estudio_bosque.md)
 
    Copyright 2026 Claudia Frías Cabello
 
